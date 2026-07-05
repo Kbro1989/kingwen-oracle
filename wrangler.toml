@@ -1,0 +1,4 @@
+name = "kingwen-oracle"
+main = "src/index.ts"
+compatibility_flags = ["nodejs_compat"]
+compatibility_date = "2026-07-05"
