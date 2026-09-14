@@ -1,0 +1,4310 @@
+{
+  "source": "kingwen-voicebox-export",
+  "emotional_input": 50,
+  "total_expanded": 64,
+  "total_resolved": 512,
+  "consensus": {
+    "consensus_hexagram_id": 2,
+    "consensus_temporal": "past",
+    "consensus_vector": {
+      "chaos": 0.2414730364888076,
+      "whimsy": 0.27618294997594767,
+      "darkTone": 0.141229151569179,
+      "coherence": 0.501667741775748,
+      "voiceWeight": 0.49963729820952185
+    },
+    "consensus_intent": "hexagram 2; past; category=transformer; action=YIELD"
+  },
+  "vector_rows": [
+    {
+      "hexagram_id": 1,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "genesis_spark",
+        "secondary_pool": "void_origin",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Creative: sovereign ASSERT | yin=0.00 yang=1.00 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 64,
+          "next": 2
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 0,
+          "yang_count": 6,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 0,
+          "old_yang_count": 6,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.0,
+          "yang_ratio": 1.0,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.274496,
+        "whimsy": 0.233249,
+        "darkTone": 0.238427,
+        "coherence": 0.553823,
+        "voiceWeight": 0.583457
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 2,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "earthy_patience",
+        "secondary_pool": "void_origin",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Receptive: transformer YIELD | yin=1.00 yang=0.00 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 1,
+          "next": 3
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 6,
+          "yang_count": 0,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 6,
+          "old_yang_count": 0,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 1.0,
+          "yang_ratio": 0.0,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.267995,
+        "whimsy": 0.304082,
+        "darkTone": 0.17016,
+        "coherence": 0.487268,
+        "voiceWeight": 0.450289
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 3,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "birth_chaos",
+        "secondary_pool": "naive_curiosity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Difficulty at the Beginning: dissipator ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 2,
+          "next": 4
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.322003,
+        "whimsy": 0.343547,
+        "darkTone": 0.238056,
+        "coherence": 0.437223,
+        "voiceWeight": 0.461895
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 4,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "naive_curiosity",
+        "secondary_pool": "gentle_restraint",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Youthful Folly: transformer WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 3,
+          "next": 5
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.283336,
+        "whimsy": 0.273998,
+        "darkTone": 0.268511,
+        "coherence": 0.465163,
+        "voiceWeight": 0.477464
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 5,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "gathered_force",
+        "secondary_pool": "measured_restraint",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Waiting: dissipator WAIT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 4,
+          "next": 6
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.283336,
+        "whimsy": 0.248961,
+        "darkTone": 0.286105,
+        "coherence": 0.489492,
+        "voiceWeight": 0.529876
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 6,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "adversarial_sharp",
+        "secondary_pool": "decisive_resolution",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Conflict: transformer ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 5,
+          "next": 7
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.283336,
+        "whimsy": 0.248961,
+        "darkTone": 0.286105,
+        "coherence": 0.489492,
+        "voiceWeight": 0.529876
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 7,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "hierarchical_command",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Army: sovereign ASSERT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 6,
+          "next": 8
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.295854,
+        "whimsy": 0.291563,
+        "darkTone": 0.237001,
+        "coherence": 0.455017,
+        "voiceWeight": 0.456306
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 8,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "warm_cooperation",
+        "secondary_pool": "harmonic_flow",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Holding Together: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 7,
+          "next": 9
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.295854,
+        "whimsy": 0.291563,
+        "darkTone": 0.237001,
+        "coherence": 0.455017,
+        "voiceWeight": 0.456306
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 9,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "gentle_restraint",
+        "secondary_pool": "adaptive_following",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Taming Power of the Small: dissipator ADAPT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 8,
+          "next": 10
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.270618,
+        "whimsy": 0.266726,
+        "darkTone": 0.257047,
+        "coherence": 0.527903,
+        "voiceWeight": 0.55911
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 10,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "cautious_confidence",
+        "secondary_pool": "advancing_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Treading: sovereign ADAPT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 9,
+          "next": 11
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.263689,
+        "whimsy": 0.246879,
+        "darkTone": 0.242419,
+        "coherence": 0.541333,
+        "voiceWeight": 0.572729
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 11,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "harmonic_flow",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Peace: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 10,
+          "next": 12
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.208368,
+        "whimsy": 0.231538,
+        "darkTone": 0.209683,
+        "coherence": 0.530127,
+        "voiceWeight": 0.533441
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 12,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "stagnant_blockage",
+        "secondary_pool": "hierarchical_command",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Standstill: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 11,
+          "next": 13
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.208368,
+        "whimsy": 0.231538,
+        "darkTone": 0.209683,
+        "coherence": 0.530127,
+        "voiceWeight": 0.533441
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 13,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "allied_collective",
+        "secondary_pool": "decisive_resolution",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Fellowship with Men: transformer ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 12,
+          "next": 14
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.258641,
+        "whimsy": 0.216596,
+        "darkTone": 0.247466,
+        "coherence": 0.546381,
+        "voiceWeight": 0.578786
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 14,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "abundant_wisdom",
+        "secondary_pool": "genesis_spark",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Possession in Great Measure: sovereign ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 13,
+          "next": 15
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.270618,
+        "whimsy": 0.246537,
+        "darkTone": 0.257047,
+        "coherence": 0.537997,
+        "voiceWeight": 0.569205
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 15,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "quiet_strength",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Modesty: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 14,
+          "next": 16
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.255476,
+        "whimsy": 0.286516,
+        "darkTone": 0.20167,
+        "coherence": 0.497414,
+        "voiceWeight": 0.471448
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 16,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "collective_energy",
+        "secondary_pool": "advancing_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Enthusiasm: dissipator ADAPT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 15,
+          "next": 17
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.282167,
+        "whimsy": 0.326124,
+        "darkTone": 0.161634,
+        "coherence": 0.477858,
+        "voiceWeight": 0.465459
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 17,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "adaptive_following",
+        "secondary_pool": "warm_cooperation",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Following: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 16,
+          "next": 18
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.282927,
+        "whimsy": 0.341466,
+        "darkTone": 0.19437,
+        "coherence": 0.489064,
+        "voiceWeight": 0.504748
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 18,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "confronting_rot",
+        "secondary_pool": "excess_weight",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Work on Decayed: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 17,
+          "next": 19
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.247596,
+        "whimsy": 0.306135,
+        "darkTone": 0.209512,
+        "coherence": 0.501178,
+        "voiceWeight": 0.50071
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 19,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "seasonal_turning",
+        "secondary_pool": "harmonic_flow",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Approach: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 18,
+          "next": 20
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.249459,
+        "whimsy": 0.333795,
+        "darkTone": 0.172955,
+        "coherence": 0.496079,
+        "voiceWeight": 0.48359
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 20,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "pattern_watching",
+        "secondary_pool": "measured_restraint",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Contemplation: boundary WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 19,
+          "next": 21
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.244412,
+        "whimsy": 0.323701,
+        "darkTone": 0.178002,
+        "coherence": 0.491032,
+        "voiceWeight": 0.479552
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 21,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "decisive_cutting",
+        "secondary_pool": "adversarial_sharp",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Biting Through: transformer ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 20,
+          "next": 22
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.27788,
+        "whimsy": 0.311182,
+        "darkTone": 0.199417,
+        "coherence": 0.494112,
+        "voiceWeight": 0.510805
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 22,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "ornamental_form",
+        "secondary_pool": "soft_persistence",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Grace: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 21,
+          "next": 23
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.247596,
+        "whimsy": 0.285946,
+        "darkTone": 0.209512,
+        "coherence": 0.511272,
+        "voiceWeight": 0.510805
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 23,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "collapsing_structure",
+        "secondary_pool": "inner_light_obscured",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Splitting Apart: dissipator WAIT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 22,
+          "next": 24
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.251883,
+        "whimsy": 0.300888,
+        "darkTone": 0.171729,
+        "coherence": 0.495018,
+        "voiceWeight": 0.465459
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 24,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "renewal_light",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Return: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 23,
+          "next": 25
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 5,
+          "yang_count": 1,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 5,
+          "old_yang_count": 1,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.8333333333333334,
+          "yang_ratio": 0.16666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.28576,
+        "whimsy": 0.311752,
+        "darkTone": 0.191575,
+        "coherence": 0.480253,
+        "voiceWeight": 0.471448
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 25,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "spontaneous_nature",
+        "secondary_pool": "genesis_spark",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Innocence: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 24,
+          "next": 26
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.273241,
+        "whimsy": 0.26915,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.545018
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 26,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "restrained_storage",
+        "secondary_pool": "quiet_strength",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Taming Power of the Great: boundary ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 25,
+          "next": 27
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.242958,
+        "whimsy": 0.243914,
+        "darkTone": 0.250774,
+        "coherence": 0.531889,
+        "voiceWeight": 0.545018
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 27,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "sustaining_nourishment",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Corners of the Mouth: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 26,
+          "next": 28
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.264858,
+        "whimsy": 0.249874,
+        "darkTone": 0.243445,
+        "coherence": 0.501178,
+        "voiceWeight": 0.508176
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 28,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "excess_weight",
+        "secondary_pool": "deep_test",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Preponderance of the Great: dissipator ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 27,
+          "next": 29
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.276578,
+        "whimsy": 0.368983,
+        "darkTone": 0.220319,
+        "coherence": 0.493855,
+        "voiceWeight": 0.509259
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 29,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "deep_test",
+        "secondary_pool": "persistent_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Abysmal: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 28,
+          "next": 30
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.32225,
+        "whimsy": 0.234732,
+        "darkTone": 0.324202,
+        "coherence": 0.433544,
+        "voiceWeight": 0.477892
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 30,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "persistent_clarity",
+        "secondary_pool": "attractive_pull",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Clinging: boundary ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 29,
+          "next": 31
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.266474,
+        "whimsy": 0.288569,
+        "darkTone": 0.215785,
+        "coherence": 0.51738,
+        "voiceWeight": 0.534992
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 31,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "attractive_pull",
+        "secondary_pool": "harmonic_flow",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Influence: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 30,
+          "next": 32
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.228557,
+        "whimsy": 0.271916,
+        "darkTone": 0.224825,
+        "coherence": 0.517004,
+        "voiceWeight": 0.520318
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 32,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "enduring_rhythm",
+        "secondary_pool": "gradual_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Duration: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 31,
+          "next": 33
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.253794,
+        "whimsy": 0.287058,
+        "darkTone": 0.219777,
+        "coherence": 0.494796,
+        "voiceWeight": 0.51628
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 33,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "strategic_withdrawal",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Retreat: boundary YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 32,
+          "next": 34
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.230981,
+        "whimsy": 0.213972,
+        "darkTone": 0.241193,
+        "coherence": 0.540273,
+        "voiceWeight": 0.554599
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 34,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "unstoppable_momentum",
+        "secondary_pool": "genesis_spark",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Power of the Great: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 33,
+          "next": 35
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.273241,
+        "whimsy": 0.26915,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.545018
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 35,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "advancing_clarity",
+        "secondary_pool": "seasonal_turning",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Progress: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 34,
+          "next": 36
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.248005,
+        "whimsy": 0.28914,
+        "darkTone": 0.207943,
+        "coherence": 0.503522,
+        "voiceWeight": 0.495635
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 36,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "inner_light_obscured",
+        "secondary_pool": "excess_weight",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Darkening of the Light: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 35,
+          "next": 37
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.248005,
+        "whimsy": 0.28914,
+        "darkTone": 0.207943,
+        "coherence": 0.503522,
+        "voiceWeight": 0.495635
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 37,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "structural_bonds",
+        "secondary_pool": "warm_cooperation",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Family: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 36,
+          "next": 38
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.263147,
+        "whimsy": 0.294386,
+        "darkTone": 0.245727,
+        "coherence": 0.509681,
+        "voiceWeight": 0.530886
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 38,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "divergent_strife",
+        "secondary_pool": "adversarial_sharp",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Opposition: dissipator ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 37,
+          "next": 39
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.268194,
+        "whimsy": 0.304481,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.534923
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 39,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "blocked_path",
+        "secondary_pool": "deep_test",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Obstruction: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 38,
+          "next": 40
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.283336,
+        "whimsy": 0.273998,
+        "darkTone": 0.268511,
+        "coherence": 0.465163,
+        "voiceWeight": 0.477464
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 40,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "breaking_storm",
+        "secondary_pool": "renewal_light",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Deliverance: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 39,
+          "next": 41
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.310027,
+        "whimsy": 0.313606,
+        "darkTone": 0.228475,
+        "coherence": 0.445607,
+        "voiceWeight": 0.471476
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 41,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "serving_loss",
+        "secondary_pool": "earthy_patience",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Decrease: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 40,
+          "next": 42
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.236941,
+        "whimsy": 0.316229,
+        "darkTone": 0.204464,
+        "coherence": 0.506225,
+        "voiceWeight": 0.504748
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 42,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "abundant_growth",
+        "secondary_pool": "advancing_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Increase: transformer ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 41,
+          "next": 43
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.253794,
+        "whimsy": 0.287058,
+        "darkTone": 0.219777,
+        "coherence": 0.494796,
+        "voiceWeight": 0.51628
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 43,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "decisive_resolution",
+        "secondary_pool": "genesis_spark",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Breakthrough: sovereign ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 42,
+          "next": 44
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.263689,
+        "whimsy": 0.246879,
+        "darkTone": 0.242419,
+        "coherence": 0.541333,
+        "voiceWeight": 0.572729
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 44,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "unexpected_vigilance",
+        "secondary_pool": "divergent_strife",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Coming to Meet: boundary WAIT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 43,
+          "next": 45
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 1,
+          "yang_count": 5,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 1,
+          "old_yang_count": 5,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.16666666666666666,
+          "yang_ratio": 0.8333333333333334,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.270618,
+        "whimsy": 0.266726,
+        "darkTone": 0.257047,
+        "coherence": 0.527903,
+        "voiceWeight": 0.55911
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 45,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "collective_assembly",
+        "secondary_pool": "harmonic_flow",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Gathering Together: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 44,
+          "next": 46
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.253052,
+        "whimsy": 0.319423,
+        "darkTone": 0.202896,
+        "coherence": 0.498474,
+        "voiceWeight": 0.489578
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 46,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "steady_ascent",
+        "secondary_pool": "advancing_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Pushing Upward: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 45,
+          "next": 47
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.244412,
+        "whimsy": 0.323701,
+        "darkTone": 0.178002,
+        "coherence": 0.491032,
+        "voiceWeight": 0.479552
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 47,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "exhausted_spirit",
+        "secondary_pool": "deep_test",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Oppression: dissipator WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 46,
+          "next": 48
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.293022,
+        "whimsy": 0.321277,
+        "darkTone": 0.239795,
+        "coherence": 0.463828,
+        "voiceWeight": 0.489606
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 48,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "community_source",
+        "secondary_pool": "soft_persistence",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Well: boundary YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 47,
+          "next": 49
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.279591,
+        "whimsy": 0.266869,
+        "darkTone": 0.265203,
+        "coherence": 0.46956,
+        "voiceWeight": 0.501138
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 49,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "upheaval_fire",
+        "secondary_pool": "decisive_cutting",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Revolution: transformer ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 48,
+          "next": 50
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.256218,
+        "whimsy": 0.27454,
+        "darkTone": 0.231098,
+        "coherence": 0.523112,
+        "voiceWeight": 0.544505
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 50,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "transformative_vessel",
+        "secondary_pool": "persistent_clarity",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Cauldron: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 49,
+          "next": 51
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.263147,
+        "whimsy": 0.294386,
+        "darkTone": 0.245727,
+        "coherence": 0.509681,
+        "voiceWeight": 0.530886
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 51,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "sudden_awakening",
+        "secondary_pool": "adversarial_sharp",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Arousing: sovereign ASSERT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 50,
+          "next": 52
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.310445,
+        "whimsy": 0.319423,
+        "darkTone": 0.212991,
+        "coherence": 0.473238,
+        "voiceWeight": 0.492606
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 52,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "meditative_pause",
+        "secondary_pool": "quiet_strength",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Keeping Still: boundary WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 51,
+          "next": 53
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.246285,
+        "whimsy": 0.283322,
+        "darkTone": 0.203238,
+        "coherence": 0.505164,
+        "voiceWeight": 0.486618
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 53,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "gradual_patience",
+        "secondary_pool": "steady_ascent",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Development: transformer ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 52,
+          "next": 54
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.247596,
+        "whimsy": 0.306135,
+        "darkTone": 0.209512,
+        "coherence": 0.501178,
+        "voiceWeight": 0.50071
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 54,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "risky_union",
+        "secondary_pool": "warm_cooperation",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Marrying Maiden: dissipator YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 53,
+          "next": 55
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.270951,
+        "whimsy": 0.311524,
+        "darkTone": 0.184789,
+        "coherence": 0.497448,
+        "voiceWeight": 0.514329
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 55,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "peak_prosperity",
+        "secondary_pool": "excess_weight",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Abundance: sovereign ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 54,
+          "next": 56
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.265903,
+        "whimsy": 0.281241,
+        "darkTone": 0.189836,
+        "coherence": 0.502495,
+        "voiceWeight": 0.520386
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 56,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "journeying_stranger",
+        "secondary_pool": "soft_persistence",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Wanderer: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 55,
+          "next": 57
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.239213,
+        "whimsy": 0.241633,
+        "darkTone": 0.229872,
+        "coherence": 0.522051,
+        "voiceWeight": 0.526374
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 57,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "soft_persistence",
+        "secondary_pool": "enduring_rhythm",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Gentle: boundary YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 56,
+          "next": 58
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.25809,
+        "whimsy": 0.284634,
+        "darkTone": 0.236145,
+        "coherence": 0.50797,
+        "voiceWeight": 0.530372
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 58,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "open_pleasure",
+        "secondary_pool": "harmonic_flow",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "The Joyous: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 57,
+          "next": 59
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.268185,
+        "whimsy": 0.304823,
+        "darkTone": 0.226051,
+        "coherence": 0.518065,
+        "voiceWeight": 0.538448
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 59,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "scattering_wind",
+        "secondary_pool": "measured_restraint",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Dispersion: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 58,
+          "next": 60
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.279591,
+        "whimsy": 0.266869,
+        "darkTone": 0.265203,
+        "coherence": 0.46956,
+        "voiceWeight": 0.501138
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 60,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "measured_restraint",
+        "secondary_pool": "community_source",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Limitation: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 59,
+          "next": 61
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.284638,
+        "whimsy": 0.276963,
+        "darkTone": 0.260155,
+        "coherence": 0.474607,
+        "voiceWeight": 0.505176
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 61,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "sincere_resonance",
+        "secondary_pool": "soft_persistence",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Inner Truth: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 60,
+          "next": 62
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 2,
+          "yang_count": 4,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 2,
+          "old_yang_count": 4,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.3333333333333333,
+          "yang_ratio": 0.6666666666666666,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.264601,
+        "whimsy": 0.339042,
+        "darkTone": 0.210738,
+        "coherence": 0.502239,
+        "voiceWeight": 0.518841
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 62,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "cautious_flight",
+        "secondary_pool": "restrained_storage",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Preponderance of the Small: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 61,
+          "next": 63
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 4,
+          "yang_count": 2,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 4,
+          "old_yang_count": 2,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.6666666666666666,
+          "yang_ratio": 0.3333333333333333,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.261265,
+        "whimsy": 0.264245,
+        "darkTone": 0.213504,
+        "coherence": 0.498782,
+        "voiceWeight": 0.502188
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 63,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "achieved_state",
+        "secondary_pool": "deep_test",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "After Completion: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 62,
+          "next": 64
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.272272,
+        "whimsy": 0.290993,
+        "darkTone": 0.244843,
+        "coherence": 0.468875,
+        "voiceWeight": 0.495663
+      },
+      "resolved_count": 8
+    },
+    {
+      "hexagram_id": 64,
+      "phase_bits": 8,
+      "emotional_input": 50,
+      "inject_site": {
+        "primary_pool": "becoming_chaos",
+        "secondary_pool": "renewal_light",
+        "porosity": 0,
+        "porosity_norm": 0.0,
+        "porosity_label": "sealed",
+        "porosity_window": [
+          0.0,
+          0.05
+        ],
+        "porosity_description": "no bleed, rigid boundary",
+        "reason": "Before Completion: transformer ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50",
+        "neighbors": {
+          "previous": 63,
+          "next": 1
+        },
+        "intent_match": 0.5,
+        "line_balance": {
+          "yin_count": 3,
+          "yang_count": 3,
+          "yao_count": 0,
+          "changing_count": 0,
+          "old_yin_count": 3,
+          "old_yang_count": 3,
+          "old_yao_count": 0,
+          "stable_yin_count": 0,
+          "stable_yang_count": 0,
+          "stable_yao_count": 0,
+          "yin_ratio": 0.5,
+          "yang_ratio": 0.5,
+          "yao_ratio": 0.0,
+          "changing_ratio": 0.0
+        }
+      },
+      "vector_mean": {
+        "chaos": 0.263888,
+        "whimsy": 0.24668,
+        "darkTone": 0.265203,
+        "coherence": 0.479654,
+        "voiceWeight": 0.511233
+      },
+      "resolved_count": 8
+    }
+  ],
+  "profile_payloads": [
+    {
+      "profile_id": "kingwen-hex-01",
+      "name": null,
+      "hexagram_id": 1,
+      "unicode": null,
+      "instruct": "kingwen_hex=1 | temporal=past | chaos=0.274 | whimsy=0.233 | darkTone=0.238 | coherence=0.554 | voiceWeight=0.583",
+      "design_prompt": "Voice shaped by hexagram 1 None: primary pool genesis_spark, secondary void_origin, porosity 0. The Creative: sovereign ASSERT | yin=0.00 yang=1.00 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.274, whimsy=0.233, darkTone=0.238, coherence=0.554, voiceWeight=0.583.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 1 None. Your tone is shaped by pools genesis_spark and void_origin. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.274496,
+        "whimsy": 0.233249,
+        "darkTone": 0.238427,
+        "coherence": 0.553823,
+        "voiceWeight": 0.583457
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-02",
+      "name": null,
+      "hexagram_id": 2,
+      "unicode": null,
+      "instruct": "kingwen_hex=2 | temporal=past | chaos=0.268 | whimsy=0.304 | darkTone=0.170 | coherence=0.487 | voiceWeight=0.450",
+      "design_prompt": "Voice shaped by hexagram 2 None: primary pool earthy_patience, secondary void_origin, porosity 0. The Receptive: transformer YIELD | yin=1.00 yang=0.00 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.268, whimsy=0.304, darkTone=0.170, coherence=0.487, voiceWeight=0.450.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 2 None. Your tone is shaped by pools earthy_patience and void_origin. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.267995,
+        "whimsy": 0.304082,
+        "darkTone": 0.17016,
+        "coherence": 0.487268,
+        "voiceWeight": 0.450289
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-03",
+      "name": null,
+      "hexagram_id": 3,
+      "unicode": null,
+      "instruct": "kingwen_hex=3 | temporal=past | chaos=0.322 | whimsy=0.344 | darkTone=0.238 | coherence=0.437 | voiceWeight=0.462",
+      "design_prompt": "Voice shaped by hexagram 3 None: primary pool birth_chaos, secondary naive_curiosity, porosity 0. Difficulty at the Beginning: dissipator ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.322, whimsy=0.344, darkTone=0.238, coherence=0.437, voiceWeight=0.462.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 3 None. Your tone is shaped by pools birth_chaos and naive_curiosity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.322003,
+        "whimsy": 0.343547,
+        "darkTone": 0.238056,
+        "coherence": 0.437223,
+        "voiceWeight": 0.461895
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-04",
+      "name": null,
+      "hexagram_id": 4,
+      "unicode": null,
+      "instruct": "kingwen_hex=4 | temporal=past | chaos=0.283 | whimsy=0.274 | darkTone=0.269 | coherence=0.465 | voiceWeight=0.477",
+      "design_prompt": "Voice shaped by hexagram 4 None: primary pool naive_curiosity, secondary gentle_restraint, porosity 0. Youthful Folly: transformer WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.283, whimsy=0.274, darkTone=0.269, coherence=0.465, voiceWeight=0.477.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 4 None. Your tone is shaped by pools naive_curiosity and gentle_restraint. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.283336,
+        "whimsy": 0.273998,
+        "darkTone": 0.268511,
+        "coherence": 0.465163,
+        "voiceWeight": 0.477464
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-05",
+      "name": null,
+      "hexagram_id": 5,
+      "unicode": null,
+      "instruct": "kingwen_hex=5 | temporal=past | chaos=0.283 | whimsy=0.249 | darkTone=0.286 | coherence=0.489 | voiceWeight=0.530",
+      "design_prompt": "Voice shaped by hexagram 5 None: primary pool gathered_force, secondary measured_restraint, porosity 0. Waiting: dissipator WAIT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.283, whimsy=0.249, darkTone=0.286, coherence=0.489, voiceWeight=0.530.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 5 None. Your tone is shaped by pools gathered_force and measured_restraint. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.283336,
+        "whimsy": 0.248961,
+        "darkTone": 0.286105,
+        "coherence": 0.489492,
+        "voiceWeight": 0.529876
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-06",
+      "name": null,
+      "hexagram_id": 6,
+      "unicode": null,
+      "instruct": "kingwen_hex=6 | temporal=past | chaos=0.283 | whimsy=0.249 | darkTone=0.286 | coherence=0.489 | voiceWeight=0.530",
+      "design_prompt": "Voice shaped by hexagram 6 None: primary pool adversarial_sharp, secondary decisive_resolution, porosity 0. Conflict: transformer ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.283, whimsy=0.249, darkTone=0.286, coherence=0.489, voiceWeight=0.530.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 6 None. Your tone is shaped by pools adversarial_sharp and decisive_resolution. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.283336,
+        "whimsy": 0.248961,
+        "darkTone": 0.286105,
+        "coherence": 0.489492,
+        "voiceWeight": 0.529876
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-07",
+      "name": null,
+      "hexagram_id": 7,
+      "unicode": null,
+      "instruct": "kingwen_hex=7 | temporal=past | chaos=0.296 | whimsy=0.292 | darkTone=0.237 | coherence=0.455 | voiceWeight=0.456",
+      "design_prompt": "Voice shaped by hexagram 7 None: primary pool hierarchical_command, secondary earthy_patience, porosity 0. The Army: sovereign ASSERT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.296, whimsy=0.292, darkTone=0.237, coherence=0.455, voiceWeight=0.456.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 7 None. Your tone is shaped by pools hierarchical_command and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.295854,
+        "whimsy": 0.291563,
+        "darkTone": 0.237001,
+        "coherence": 0.455017,
+        "voiceWeight": 0.456306
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-08",
+      "name": null,
+      "hexagram_id": 8,
+      "unicode": null,
+      "instruct": "kingwen_hex=8 | temporal=past | chaos=0.296 | whimsy=0.292 | darkTone=0.237 | coherence=0.455 | voiceWeight=0.456",
+      "design_prompt": "Voice shaped by hexagram 8 None: primary pool warm_cooperation, secondary harmonic_flow, porosity 0. Holding Together: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.296, whimsy=0.292, darkTone=0.237, coherence=0.455, voiceWeight=0.456.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 8 None. Your tone is shaped by pools warm_cooperation and harmonic_flow. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.295854,
+        "whimsy": 0.291563,
+        "darkTone": 0.237001,
+        "coherence": 0.455017,
+        "voiceWeight": 0.456306
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-09",
+      "name": null,
+      "hexagram_id": 9,
+      "unicode": null,
+      "instruct": "kingwen_hex=9 | temporal=past | chaos=0.271 | whimsy=0.267 | darkTone=0.257 | coherence=0.528 | voiceWeight=0.559",
+      "design_prompt": "Voice shaped by hexagram 9 None: primary pool gentle_restraint, secondary adaptive_following, porosity 0. Taming Power of the Small: dissipator ADAPT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.271, whimsy=0.267, darkTone=0.257, coherence=0.528, voiceWeight=0.559.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 9 None. Your tone is shaped by pools gentle_restraint and adaptive_following. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.270618,
+        "whimsy": 0.266726,
+        "darkTone": 0.257047,
+        "coherence": 0.527903,
+        "voiceWeight": 0.55911
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-10",
+      "name": null,
+      "hexagram_id": 10,
+      "unicode": null,
+      "instruct": "kingwen_hex=10 | temporal=past | chaos=0.264 | whimsy=0.247 | darkTone=0.242 | coherence=0.541 | voiceWeight=0.573",
+      "design_prompt": "Voice shaped by hexagram 10 None: primary pool cautious_confidence, secondary advancing_clarity, porosity 0. Treading: sovereign ADAPT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.264, whimsy=0.247, darkTone=0.242, coherence=0.541, voiceWeight=0.573.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 10 None. Your tone is shaped by pools cautious_confidence and advancing_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.263689,
+        "whimsy": 0.246879,
+        "darkTone": 0.242419,
+        "coherence": 0.541333,
+        "voiceWeight": 0.572729
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-11",
+      "name": null,
+      "hexagram_id": 11,
+      "unicode": null,
+      "instruct": "kingwen_hex=11 | temporal=past | chaos=0.208 | whimsy=0.232 | darkTone=0.210 | coherence=0.530 | voiceWeight=0.533",
+      "design_prompt": "Voice shaped by hexagram 11 None: primary pool harmonic_flow, secondary earthy_patience, porosity 0. Peace: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.208, whimsy=0.232, darkTone=0.210, coherence=0.530, voiceWeight=0.533.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 11 None. Your tone is shaped by pools harmonic_flow and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.208368,
+        "whimsy": 0.231538,
+        "darkTone": 0.209683,
+        "coherence": 0.530127,
+        "voiceWeight": 0.533441
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-12",
+      "name": null,
+      "hexagram_id": 12,
+      "unicode": null,
+      "instruct": "kingwen_hex=12 | temporal=past | chaos=0.208 | whimsy=0.232 | darkTone=0.210 | coherence=0.530 | voiceWeight=0.533",
+      "design_prompt": "Voice shaped by hexagram 12 None: primary pool stagnant_blockage, secondary hierarchical_command, porosity 0. Standstill: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.208, whimsy=0.232, darkTone=0.210, coherence=0.530, voiceWeight=0.533.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 12 None. Your tone is shaped by pools stagnant_blockage and hierarchical_command. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.208368,
+        "whimsy": 0.231538,
+        "darkTone": 0.209683,
+        "coherence": 0.530127,
+        "voiceWeight": 0.533441
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-13",
+      "name": null,
+      "hexagram_id": 13,
+      "unicode": null,
+      "instruct": "kingwen_hex=13 | temporal=past | chaos=0.259 | whimsy=0.217 | darkTone=0.247 | coherence=0.546 | voiceWeight=0.579",
+      "design_prompt": "Voice shaped by hexagram 13 None: primary pool allied_collective, secondary decisive_resolution, porosity 0. Fellowship with Men: transformer ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.259, whimsy=0.217, darkTone=0.247, coherence=0.546, voiceWeight=0.579.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 13 None. Your tone is shaped by pools allied_collective and decisive_resolution. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.258641,
+        "whimsy": 0.216596,
+        "darkTone": 0.247466,
+        "coherence": 0.546381,
+        "voiceWeight": 0.578786
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-14",
+      "name": null,
+      "hexagram_id": 14,
+      "unicode": null,
+      "instruct": "kingwen_hex=14 | temporal=past | chaos=0.271 | whimsy=0.247 | darkTone=0.257 | coherence=0.538 | voiceWeight=0.569",
+      "design_prompt": "Voice shaped by hexagram 14 None: primary pool abundant_wisdom, secondary genesis_spark, porosity 0. Possession in Great Measure: sovereign ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.271, whimsy=0.247, darkTone=0.257, coherence=0.538, voiceWeight=0.569.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 14 None. Your tone is shaped by pools abundant_wisdom and genesis_spark. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.270618,
+        "whimsy": 0.246537,
+        "darkTone": 0.257047,
+        "coherence": 0.537997,
+        "voiceWeight": 0.569205
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-15",
+      "name": null,
+      "hexagram_id": 15,
+      "unicode": null,
+      "instruct": "kingwen_hex=15 | temporal=past | chaos=0.255 | whimsy=0.287 | darkTone=0.202 | coherence=0.497 | voiceWeight=0.471",
+      "design_prompt": "Voice shaped by hexagram 15 None: primary pool quiet_strength, secondary earthy_patience, porosity 0. Modesty: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.255, whimsy=0.287, darkTone=0.202, coherence=0.497, voiceWeight=0.471.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 15 None. Your tone is shaped by pools quiet_strength and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.255476,
+        "whimsy": 0.286516,
+        "darkTone": 0.20167,
+        "coherence": 0.497414,
+        "voiceWeight": 0.471448
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-16",
+      "name": null,
+      "hexagram_id": 16,
+      "unicode": null,
+      "instruct": "kingwen_hex=16 | temporal=past | chaos=0.282 | whimsy=0.326 | darkTone=0.162 | coherence=0.478 | voiceWeight=0.465",
+      "design_prompt": "Voice shaped by hexagram 16 None: primary pool collective_energy, secondary advancing_clarity, porosity 0. Enthusiasm: dissipator ADAPT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.282, whimsy=0.326, darkTone=0.162, coherence=0.478, voiceWeight=0.465.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 16 None. Your tone is shaped by pools collective_energy and advancing_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.282167,
+        "whimsy": 0.326124,
+        "darkTone": 0.161634,
+        "coherence": 0.477858,
+        "voiceWeight": 0.465459
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-17",
+      "name": null,
+      "hexagram_id": 17,
+      "unicode": null,
+      "instruct": "kingwen_hex=17 | temporal=past | chaos=0.283 | whimsy=0.341 | darkTone=0.194 | coherence=0.489 | voiceWeight=0.505",
+      "design_prompt": "Voice shaped by hexagram 17 None: primary pool adaptive_following, secondary warm_cooperation, porosity 0. Following: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.283, whimsy=0.341, darkTone=0.194, coherence=0.489, voiceWeight=0.505.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 17 None. Your tone is shaped by pools adaptive_following and warm_cooperation. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.282927,
+        "whimsy": 0.341466,
+        "darkTone": 0.19437,
+        "coherence": 0.489064,
+        "voiceWeight": 0.504748
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-18",
+      "name": null,
+      "hexagram_id": 18,
+      "unicode": null,
+      "instruct": "kingwen_hex=18 | temporal=past | chaos=0.248 | whimsy=0.306 | darkTone=0.210 | coherence=0.501 | voiceWeight=0.501",
+      "design_prompt": "Voice shaped by hexagram 18 None: primary pool confronting_rot, secondary excess_weight, porosity 0. Work on Decayed: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.248, whimsy=0.306, darkTone=0.210, coherence=0.501, voiceWeight=0.501.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 18 None. Your tone is shaped by pools confronting_rot and excess_weight. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.247596,
+        "whimsy": 0.306135,
+        "darkTone": 0.209512,
+        "coherence": 0.501178,
+        "voiceWeight": 0.50071
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-19",
+      "name": null,
+      "hexagram_id": 19,
+      "unicode": null,
+      "instruct": "kingwen_hex=19 | temporal=past | chaos=0.249 | whimsy=0.334 | darkTone=0.173 | coherence=0.496 | voiceWeight=0.484",
+      "design_prompt": "Voice shaped by hexagram 19 None: primary pool seasonal_turning, secondary harmonic_flow, porosity 0. Approach: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.249, whimsy=0.334, darkTone=0.173, coherence=0.496, voiceWeight=0.484.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 19 None. Your tone is shaped by pools seasonal_turning and harmonic_flow. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.249459,
+        "whimsy": 0.333795,
+        "darkTone": 0.172955,
+        "coherence": 0.496079,
+        "voiceWeight": 0.48359
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-20",
+      "name": null,
+      "hexagram_id": 20,
+      "unicode": null,
+      "instruct": "kingwen_hex=20 | temporal=past | chaos=0.244 | whimsy=0.324 | darkTone=0.178 | coherence=0.491 | voiceWeight=0.480",
+      "design_prompt": "Voice shaped by hexagram 20 None: primary pool pattern_watching, secondary measured_restraint, porosity 0. Contemplation: boundary WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.244, whimsy=0.324, darkTone=0.178, coherence=0.491, voiceWeight=0.480.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 20 None. Your tone is shaped by pools pattern_watching and measured_restraint. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.244412,
+        "whimsy": 0.323701,
+        "darkTone": 0.178002,
+        "coherence": 0.491032,
+        "voiceWeight": 0.479552
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-21",
+      "name": null,
+      "hexagram_id": 21,
+      "unicode": null,
+      "instruct": "kingwen_hex=21 | temporal=past | chaos=0.278 | whimsy=0.311 | darkTone=0.199 | coherence=0.494 | voiceWeight=0.511",
+      "design_prompt": "Voice shaped by hexagram 21 None: primary pool decisive_cutting, secondary adversarial_sharp, porosity 0. Biting Through: transformer ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.278, whimsy=0.311, darkTone=0.199, coherence=0.494, voiceWeight=0.511.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 21 None. Your tone is shaped by pools decisive_cutting and adversarial_sharp. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.27788,
+        "whimsy": 0.311182,
+        "darkTone": 0.199417,
+        "coherence": 0.494112,
+        "voiceWeight": 0.510805
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-22",
+      "name": null,
+      "hexagram_id": 22,
+      "unicode": null,
+      "instruct": "kingwen_hex=22 | temporal=past | chaos=0.248 | whimsy=0.286 | darkTone=0.210 | coherence=0.511 | voiceWeight=0.511",
+      "design_prompt": "Voice shaped by hexagram 22 None: primary pool ornamental_form, secondary soft_persistence, porosity 0. Grace: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.248, whimsy=0.286, darkTone=0.210, coherence=0.511, voiceWeight=0.511.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 22 None. Your tone is shaped by pools ornamental_form and soft_persistence. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.247596,
+        "whimsy": 0.285946,
+        "darkTone": 0.209512,
+        "coherence": 0.511272,
+        "voiceWeight": 0.510805
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-23",
+      "name": null,
+      "hexagram_id": 23,
+      "unicode": null,
+      "instruct": "kingwen_hex=23 | temporal=past | chaos=0.252 | whimsy=0.301 | darkTone=0.172 | coherence=0.495 | voiceWeight=0.465",
+      "design_prompt": "Voice shaped by hexagram 23 None: primary pool collapsing_structure, secondary inner_light_obscured, porosity 0. Splitting Apart: dissipator WAIT | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.252, whimsy=0.301, darkTone=0.172, coherence=0.495, voiceWeight=0.465.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 23 None. Your tone is shaped by pools collapsing_structure and inner_light_obscured. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.251883,
+        "whimsy": 0.300888,
+        "darkTone": 0.171729,
+        "coherence": 0.495018,
+        "voiceWeight": 0.465459
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-24",
+      "name": null,
+      "hexagram_id": 24,
+      "unicode": null,
+      "instruct": "kingwen_hex=24 | temporal=past | chaos=0.286 | whimsy=0.312 | darkTone=0.192 | coherence=0.480 | voiceWeight=0.471",
+      "design_prompt": "Voice shaped by hexagram 24 None: primary pool renewal_light, secondary earthy_patience, porosity 0. Return: transformer YIELD | yin=0.83 yang=0.17 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.286, whimsy=0.312, darkTone=0.192, coherence=0.480, voiceWeight=0.471.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 24 None. Your tone is shaped by pools renewal_light and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.28576,
+        "whimsy": 0.311752,
+        "darkTone": 0.191575,
+        "coherence": 0.480253,
+        "voiceWeight": 0.471448
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-25",
+      "name": null,
+      "hexagram_id": 25,
+      "unicode": null,
+      "instruct": "kingwen_hex=25 | temporal=past | chaos=0.273 | whimsy=0.269 | darkTone=0.241 | coherence=0.515 | voiceWeight=0.545",
+      "design_prompt": "Voice shaped by hexagram 25 None: primary pool spontaneous_nature, secondary genesis_spark, porosity 0. Innocence: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.273, whimsy=0.269, darkTone=0.241, coherence=0.515, voiceWeight=0.545.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 25 None. Your tone is shaped by pools spontaneous_nature and genesis_spark. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.273241,
+        "whimsy": 0.26915,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.545018
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-26",
+      "name": null,
+      "hexagram_id": 26,
+      "unicode": null,
+      "instruct": "kingwen_hex=26 | temporal=past | chaos=0.243 | whimsy=0.244 | darkTone=0.251 | coherence=0.532 | voiceWeight=0.545",
+      "design_prompt": "Voice shaped by hexagram 26 None: primary pool restrained_storage, secondary quiet_strength, porosity 0. Taming Power of the Great: boundary ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.243, whimsy=0.244, darkTone=0.251, coherence=0.532, voiceWeight=0.545.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 26 None. Your tone is shaped by pools restrained_storage and quiet_strength. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.242958,
+        "whimsy": 0.243914,
+        "darkTone": 0.250774,
+        "coherence": 0.531889,
+        "voiceWeight": 0.545018
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-27",
+      "name": null,
+      "hexagram_id": 27,
+      "unicode": null,
+      "instruct": "kingwen_hex=27 | temporal=past | chaos=0.265 | whimsy=0.250 | darkTone=0.243 | coherence=0.501 | voiceWeight=0.508",
+      "design_prompt": "Voice shaped by hexagram 27 None: primary pool sustaining_nourishment, secondary earthy_patience, porosity 0. Corners of the Mouth: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.265, whimsy=0.250, darkTone=0.243, coherence=0.501, voiceWeight=0.508.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 27 None. Your tone is shaped by pools sustaining_nourishment and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.264858,
+        "whimsy": 0.249874,
+        "darkTone": 0.243445,
+        "coherence": 0.501178,
+        "voiceWeight": 0.508176
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-28",
+      "name": null,
+      "hexagram_id": 28,
+      "unicode": null,
+      "instruct": "kingwen_hex=28 | temporal=past | chaos=0.277 | whimsy=0.369 | darkTone=0.220 | coherence=0.494 | voiceWeight=0.509",
+      "design_prompt": "Voice shaped by hexagram 28 None: primary pool excess_weight, secondary deep_test, porosity 0. Preponderance of the Great: dissipator ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.277, whimsy=0.369, darkTone=0.220, coherence=0.494, voiceWeight=0.509.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 28 None. Your tone is shaped by pools excess_weight and deep_test. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.276578,
+        "whimsy": 0.368983,
+        "darkTone": 0.220319,
+        "coherence": 0.493855,
+        "voiceWeight": 0.509259
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-29",
+      "name": null,
+      "hexagram_id": 29,
+      "unicode": null,
+      "instruct": "kingwen_hex=29 | temporal=past | chaos=0.322 | whimsy=0.235 | darkTone=0.324 | coherence=0.434 | voiceWeight=0.478",
+      "design_prompt": "Voice shaped by hexagram 29 None: primary pool deep_test, secondary persistent_clarity, porosity 0. The Abysmal: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.322, whimsy=0.235, darkTone=0.324, coherence=0.434, voiceWeight=0.478.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 29 None. Your tone is shaped by pools deep_test and persistent_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.32225,
+        "whimsy": 0.234732,
+        "darkTone": 0.324202,
+        "coherence": 0.433544,
+        "voiceWeight": 0.477892
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-30",
+      "name": null,
+      "hexagram_id": 30,
+      "unicode": null,
+      "instruct": "kingwen_hex=30 | temporal=past | chaos=0.266 | whimsy=0.289 | darkTone=0.216 | coherence=0.517 | voiceWeight=0.535",
+      "design_prompt": "Voice shaped by hexagram 30 None: primary pool persistent_clarity, secondary attractive_pull, porosity 0. The Clinging: boundary ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.266, whimsy=0.289, darkTone=0.216, coherence=0.517, voiceWeight=0.535.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 30 None. Your tone is shaped by pools persistent_clarity and attractive_pull. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.266474,
+        "whimsy": 0.288569,
+        "darkTone": 0.215785,
+        "coherence": 0.51738,
+        "voiceWeight": 0.534992
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-31",
+      "name": null,
+      "hexagram_id": 31,
+      "unicode": null,
+      "instruct": "kingwen_hex=31 | temporal=past | chaos=0.229 | whimsy=0.272 | darkTone=0.225 | coherence=0.517 | voiceWeight=0.520",
+      "design_prompt": "Voice shaped by hexagram 31 None: primary pool attractive_pull, secondary harmonic_flow, porosity 0. Influence: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.229, whimsy=0.272, darkTone=0.225, coherence=0.517, voiceWeight=0.520.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 31 None. Your tone is shaped by pools attractive_pull and harmonic_flow. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.228557,
+        "whimsy": 0.271916,
+        "darkTone": 0.224825,
+        "coherence": 0.517004,
+        "voiceWeight": 0.520318
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-32",
+      "name": null,
+      "hexagram_id": 32,
+      "unicode": null,
+      "instruct": "kingwen_hex=32 | temporal=past | chaos=0.254 | whimsy=0.287 | darkTone=0.220 | coherence=0.495 | voiceWeight=0.516",
+      "design_prompt": "Voice shaped by hexagram 32 None: primary pool enduring_rhythm, secondary gradual_patience, porosity 0. Duration: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.254, whimsy=0.287, darkTone=0.220, coherence=0.495, voiceWeight=0.516.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 32 None. Your tone is shaped by pools enduring_rhythm and gradual_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.253794,
+        "whimsy": 0.287058,
+        "darkTone": 0.219777,
+        "coherence": 0.494796,
+        "voiceWeight": 0.51628
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-33",
+      "name": null,
+      "hexagram_id": 33,
+      "unicode": null,
+      "instruct": "kingwen_hex=33 | temporal=past | chaos=0.231 | whimsy=0.214 | darkTone=0.241 | coherence=0.540 | voiceWeight=0.555",
+      "design_prompt": "Voice shaped by hexagram 33 None: primary pool strategic_withdrawal, secondary earthy_patience, porosity 0. Retreat: boundary YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.231, whimsy=0.214, darkTone=0.241, coherence=0.540, voiceWeight=0.555.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 33 None. Your tone is shaped by pools strategic_withdrawal and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.230981,
+        "whimsy": 0.213972,
+        "darkTone": 0.241193,
+        "coherence": 0.540273,
+        "voiceWeight": 0.554599
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-34",
+      "name": null,
+      "hexagram_id": 34,
+      "unicode": null,
+      "instruct": "kingwen_hex=34 | temporal=past | chaos=0.273 | whimsy=0.269 | darkTone=0.241 | coherence=0.515 | voiceWeight=0.545",
+      "design_prompt": "Voice shaped by hexagram 34 None: primary pool unstoppable_momentum, secondary genesis_spark, porosity 0. Power of the Great: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.273, whimsy=0.269, darkTone=0.241, coherence=0.515, voiceWeight=0.545.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 34 None. Your tone is shaped by pools unstoppable_momentum and genesis_spark. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.273241,
+        "whimsy": 0.26915,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.545018
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-35",
+      "name": null,
+      "hexagram_id": 35,
+      "unicode": null,
+      "instruct": "kingwen_hex=35 | temporal=past | chaos=0.248 | whimsy=0.289 | darkTone=0.208 | coherence=0.504 | voiceWeight=0.496",
+      "design_prompt": "Voice shaped by hexagram 35 None: primary pool advancing_clarity, secondary seasonal_turning, porosity 0. Progress: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.248, whimsy=0.289, darkTone=0.208, coherence=0.504, voiceWeight=0.496.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 35 None. Your tone is shaped by pools advancing_clarity and seasonal_turning. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.248005,
+        "whimsy": 0.28914,
+        "darkTone": 0.207943,
+        "coherence": 0.503522,
+        "voiceWeight": 0.495635
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-36",
+      "name": null,
+      "hexagram_id": 36,
+      "unicode": null,
+      "instruct": "kingwen_hex=36 | temporal=past | chaos=0.248 | whimsy=0.289 | darkTone=0.208 | coherence=0.504 | voiceWeight=0.496",
+      "design_prompt": "Voice shaped by hexagram 36 None: primary pool inner_light_obscured, secondary excess_weight, porosity 0. Darkening of the Light: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.248, whimsy=0.289, darkTone=0.208, coherence=0.504, voiceWeight=0.496.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 36 None. Your tone is shaped by pools inner_light_obscured and excess_weight. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.248005,
+        "whimsy": 0.28914,
+        "darkTone": 0.207943,
+        "coherence": 0.503522,
+        "voiceWeight": 0.495635
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-37",
+      "name": null,
+      "hexagram_id": 37,
+      "unicode": null,
+      "instruct": "kingwen_hex=37 | temporal=past | chaos=0.263 | whimsy=0.294 | darkTone=0.246 | coherence=0.510 | voiceWeight=0.531",
+      "design_prompt": "Voice shaped by hexagram 37 None: primary pool structural_bonds, secondary warm_cooperation, porosity 0. The Family: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.263, whimsy=0.294, darkTone=0.246, coherence=0.510, voiceWeight=0.531.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 37 None. Your tone is shaped by pools structural_bonds and warm_cooperation. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.263147,
+        "whimsy": 0.294386,
+        "darkTone": 0.245727,
+        "coherence": 0.509681,
+        "voiceWeight": 0.530886
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-38",
+      "name": null,
+      "hexagram_id": 38,
+      "unicode": null,
+      "instruct": "kingwen_hex=38 | temporal=past | chaos=0.268 | whimsy=0.304 | darkTone=0.241 | coherence=0.515 | voiceWeight=0.535",
+      "design_prompt": "Voice shaped by hexagram 38 None: primary pool divergent_strife, secondary adversarial_sharp, porosity 0. Opposition: dissipator ADAPT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.268, whimsy=0.304, darkTone=0.241, coherence=0.515, voiceWeight=0.535.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 38 None. Your tone is shaped by pools divergent_strife and adversarial_sharp. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.268194,
+        "whimsy": 0.304481,
+        "darkTone": 0.240679,
+        "coherence": 0.514728,
+        "voiceWeight": 0.534923
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-39",
+      "name": null,
+      "hexagram_id": 39,
+      "unicode": null,
+      "instruct": "kingwen_hex=39 | temporal=past | chaos=0.283 | whimsy=0.274 | darkTone=0.269 | coherence=0.465 | voiceWeight=0.477",
+      "design_prompt": "Voice shaped by hexagram 39 None: primary pool blocked_path, secondary deep_test, porosity 0. Obstruction: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.283, whimsy=0.274, darkTone=0.269, coherence=0.465, voiceWeight=0.477.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 39 None. Your tone is shaped by pools blocked_path and deep_test. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.283336,
+        "whimsy": 0.273998,
+        "darkTone": 0.268511,
+        "coherence": 0.465163,
+        "voiceWeight": 0.477464
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-40",
+      "name": null,
+      "hexagram_id": 40,
+      "unicode": null,
+      "instruct": "kingwen_hex=40 | temporal=past | chaos=0.310 | whimsy=0.314 | darkTone=0.228 | coherence=0.446 | voiceWeight=0.471",
+      "design_prompt": "Voice shaped by hexagram 40 None: primary pool breaking_storm, secondary renewal_light, porosity 0. Deliverance: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.310, whimsy=0.314, darkTone=0.228, coherence=0.446, voiceWeight=0.471.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 40 None. Your tone is shaped by pools breaking_storm and renewal_light. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.310027,
+        "whimsy": 0.313606,
+        "darkTone": 0.228475,
+        "coherence": 0.445607,
+        "voiceWeight": 0.471476
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-41",
+      "name": null,
+      "hexagram_id": 41,
+      "unicode": null,
+      "instruct": "kingwen_hex=41 | temporal=past | chaos=0.237 | whimsy=0.316 | darkTone=0.204 | coherence=0.506 | voiceWeight=0.505",
+      "design_prompt": "Voice shaped by hexagram 41 None: primary pool serving_loss, secondary earthy_patience, porosity 0. Decrease: transformer YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.237, whimsy=0.316, darkTone=0.204, coherence=0.506, voiceWeight=0.505.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 41 None. Your tone is shaped by pools serving_loss and earthy_patience. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.236941,
+        "whimsy": 0.316229,
+        "darkTone": 0.204464,
+        "coherence": 0.506225,
+        "voiceWeight": 0.504748
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-42",
+      "name": null,
+      "hexagram_id": 42,
+      "unicode": null,
+      "instruct": "kingwen_hex=42 | temporal=past | chaos=0.254 | whimsy=0.287 | darkTone=0.220 | coherence=0.495 | voiceWeight=0.516",
+      "design_prompt": "Voice shaped by hexagram 42 None: primary pool abundant_growth, secondary advancing_clarity, porosity 0. Increase: transformer ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.254, whimsy=0.287, darkTone=0.220, coherence=0.495, voiceWeight=0.516.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 42 None. Your tone is shaped by pools abundant_growth and advancing_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.253794,
+        "whimsy": 0.287058,
+        "darkTone": 0.219777,
+        "coherence": 0.494796,
+        "voiceWeight": 0.51628
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-43",
+      "name": null,
+      "hexagram_id": 43,
+      "unicode": null,
+      "instruct": "kingwen_hex=43 | temporal=past | chaos=0.264 | whimsy=0.247 | darkTone=0.242 | coherence=0.541 | voiceWeight=0.573",
+      "design_prompt": "Voice shaped by hexagram 43 None: primary pool decisive_resolution, secondary genesis_spark, porosity 0. Breakthrough: sovereign ASSERT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.264, whimsy=0.247, darkTone=0.242, coherence=0.541, voiceWeight=0.573.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 43 None. Your tone is shaped by pools decisive_resolution and genesis_spark. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.263689,
+        "whimsy": 0.246879,
+        "darkTone": 0.242419,
+        "coherence": 0.541333,
+        "voiceWeight": 0.572729
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-44",
+      "name": null,
+      "hexagram_id": 44,
+      "unicode": null,
+      "instruct": "kingwen_hex=44 | temporal=past | chaos=0.271 | whimsy=0.267 | darkTone=0.257 | coherence=0.528 | voiceWeight=0.559",
+      "design_prompt": "Voice shaped by hexagram 44 None: primary pool unexpected_vigilance, secondary divergent_strife, porosity 0. Coming to Meet: boundary WAIT | yin=0.17 yang=0.83 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.271, whimsy=0.267, darkTone=0.257, coherence=0.528, voiceWeight=0.559.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 44 None. Your tone is shaped by pools unexpected_vigilance and divergent_strife. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.270618,
+        "whimsy": 0.266726,
+        "darkTone": 0.257047,
+        "coherence": 0.527903,
+        "voiceWeight": 0.55911
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-45",
+      "name": null,
+      "hexagram_id": 45,
+      "unicode": null,
+      "instruct": "kingwen_hex=45 | temporal=past | chaos=0.253 | whimsy=0.319 | darkTone=0.203 | coherence=0.498 | voiceWeight=0.490",
+      "design_prompt": "Voice shaped by hexagram 45 None: primary pool collective_assembly, secondary harmonic_flow, porosity 0. Gathering Together: transformer YIELD | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.253, whimsy=0.319, darkTone=0.203, coherence=0.498, voiceWeight=0.490.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 45 None. Your tone is shaped by pools collective_assembly and harmonic_flow. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.253052,
+        "whimsy": 0.319423,
+        "darkTone": 0.202896,
+        "coherence": 0.498474,
+        "voiceWeight": 0.489578
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-46",
+      "name": null,
+      "hexagram_id": 46,
+      "unicode": null,
+      "instruct": "kingwen_hex=46 | temporal=past | chaos=0.244 | whimsy=0.324 | darkTone=0.178 | coherence=0.491 | voiceWeight=0.480",
+      "design_prompt": "Voice shaped by hexagram 46 None: primary pool steady_ascent, secondary advancing_clarity, porosity 0. Pushing Upward: transformer ADAPT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.244, whimsy=0.324, darkTone=0.178, coherence=0.491, voiceWeight=0.480.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 46 None. Your tone is shaped by pools steady_ascent and advancing_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.244412,
+        "whimsy": 0.323701,
+        "darkTone": 0.178002,
+        "coherence": 0.491032,
+        "voiceWeight": 0.479552
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-47",
+      "name": null,
+      "hexagram_id": 47,
+      "unicode": null,
+      "instruct": "kingwen_hex=47 | temporal=past | chaos=0.293 | whimsy=0.321 | darkTone=0.240 | coherence=0.464 | voiceWeight=0.490",
+      "design_prompt": "Voice shaped by hexagram 47 None: primary pool exhausted_spirit, secondary deep_test, porosity 0. Oppression: dissipator WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.293, whimsy=0.321, darkTone=0.240, coherence=0.464, voiceWeight=0.490.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 47 None. Your tone is shaped by pools exhausted_spirit and deep_test. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.293022,
+        "whimsy": 0.321277,
+        "darkTone": 0.239795,
+        "coherence": 0.463828,
+        "voiceWeight": 0.489606
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-48",
+      "name": null,
+      "hexagram_id": 48,
+      "unicode": null,
+      "instruct": "kingwen_hex=48 | temporal=past | chaos=0.280 | whimsy=0.267 | darkTone=0.265 | coherence=0.470 | voiceWeight=0.501",
+      "design_prompt": "Voice shaped by hexagram 48 None: primary pool community_source, secondary soft_persistence, porosity 0. The Well: boundary YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.280, whimsy=0.267, darkTone=0.265, coherence=0.470, voiceWeight=0.501.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 48 None. Your tone is shaped by pools community_source and soft_persistence. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.279591,
+        "whimsy": 0.266869,
+        "darkTone": 0.265203,
+        "coherence": 0.46956,
+        "voiceWeight": 0.501138
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-49",
+      "name": null,
+      "hexagram_id": 49,
+      "unicode": null,
+      "instruct": "kingwen_hex=49 | temporal=past | chaos=0.256 | whimsy=0.275 | darkTone=0.231 | coherence=0.523 | voiceWeight=0.545",
+      "design_prompt": "Voice shaped by hexagram 49 None: primary pool upheaval_fire, secondary decisive_cutting, porosity 0. Revolution: transformer ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.256, whimsy=0.275, darkTone=0.231, coherence=0.523, voiceWeight=0.545.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 49 None. Your tone is shaped by pools upheaval_fire and decisive_cutting. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.256218,
+        "whimsy": 0.27454,
+        "darkTone": 0.231098,
+        "coherence": 0.523112,
+        "voiceWeight": 0.544505
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-50",
+      "name": null,
+      "hexagram_id": 50,
+      "unicode": null,
+      "instruct": "kingwen_hex=50 | temporal=past | chaos=0.263 | whimsy=0.294 | darkTone=0.246 | coherence=0.510 | voiceWeight=0.531",
+      "design_prompt": "Voice shaped by hexagram 50 None: primary pool transformative_vessel, secondary persistent_clarity, porosity 0. The Cauldron: sovereign ASSERT | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.263, whimsy=0.294, darkTone=0.246, coherence=0.510, voiceWeight=0.531.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 50 None. Your tone is shaped by pools transformative_vessel and persistent_clarity. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.263147,
+        "whimsy": 0.294386,
+        "darkTone": 0.245727,
+        "coherence": 0.509681,
+        "voiceWeight": 0.530886
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-51",
+      "name": null,
+      "hexagram_id": 51,
+      "unicode": null,
+      "instruct": "kingwen_hex=51 | temporal=past | chaos=0.310 | whimsy=0.319 | darkTone=0.213 | coherence=0.473 | voiceWeight=0.493",
+      "design_prompt": "Voice shaped by hexagram 51 None: primary pool sudden_awakening, secondary adversarial_sharp, porosity 0. The Arousing: sovereign ASSERT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.310, whimsy=0.319, darkTone=0.213, coherence=0.473, voiceWeight=0.493.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 51 None. Your tone is shaped by pools sudden_awakening and adversarial_sharp. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.310445,
+        "whimsy": 0.319423,
+        "darkTone": 0.212991,
+        "coherence": 0.473238,
+        "voiceWeight": 0.492606
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-52",
+      "name": null,
+      "hexagram_id": 52,
+      "unicode": null,
+      "instruct": "kingwen_hex=52 | temporal=past | chaos=0.246 | whimsy=0.283 | darkTone=0.203 | coherence=0.505 | voiceWeight=0.487",
+      "design_prompt": "Voice shaped by hexagram 52 None: primary pool meditative_pause, secondary quiet_strength, porosity 0. Keeping Still: boundary WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.246, whimsy=0.283, darkTone=0.203, coherence=0.505, voiceWeight=0.487.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 52 None. Your tone is shaped by pools meditative_pause and quiet_strength. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.246285,
+        "whimsy": 0.283322,
+        "darkTone": 0.203238,
+        "coherence": 0.505164,
+        "voiceWeight": 0.486618
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-53",
+      "name": null,
+      "hexagram_id": 53,
+      "unicode": null,
+      "instruct": "kingwen_hex=53 | temporal=past | chaos=0.248 | whimsy=0.306 | darkTone=0.210 | coherence=0.501 | voiceWeight=0.501",
+      "design_prompt": "Voice shaped by hexagram 53 None: primary pool gradual_patience, secondary steady_ascent, porosity 0. Development: transformer ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.248, whimsy=0.306, darkTone=0.210, coherence=0.501, voiceWeight=0.501.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 53 None. Your tone is shaped by pools gradual_patience and steady_ascent. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.247596,
+        "whimsy": 0.306135,
+        "darkTone": 0.209512,
+        "coherence": 0.501178,
+        "voiceWeight": 0.50071
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-54",
+      "name": null,
+      "hexagram_id": 54,
+      "unicode": null,
+      "instruct": "kingwen_hex=54 | temporal=past | chaos=0.271 | whimsy=0.312 | darkTone=0.185 | coherence=0.497 | voiceWeight=0.514",
+      "design_prompt": "Voice shaped by hexagram 54 None: primary pool risky_union, secondary warm_cooperation, porosity 0. The Marrying Maiden: dissipator YIELD | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.271, whimsy=0.312, darkTone=0.185, coherence=0.497, voiceWeight=0.514.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 54 None. Your tone is shaped by pools risky_union and warm_cooperation. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.270951,
+        "whimsy": 0.311524,
+        "darkTone": 0.184789,
+        "coherence": 0.497448,
+        "voiceWeight": 0.514329
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-55",
+      "name": null,
+      "hexagram_id": 55,
+      "unicode": null,
+      "instruct": "kingwen_hex=55 | temporal=past | chaos=0.266 | whimsy=0.281 | darkTone=0.190 | coherence=0.502 | voiceWeight=0.520",
+      "design_prompt": "Voice shaped by hexagram 55 None: primary pool peak_prosperity, secondary excess_weight, porosity 0. Abundance: sovereign ASSERT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.266, whimsy=0.281, darkTone=0.190, coherence=0.502, voiceWeight=0.520.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 55 None. Your tone is shaped by pools peak_prosperity and excess_weight. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.265903,
+        "whimsy": 0.281241,
+        "darkTone": 0.189836,
+        "coherence": 0.502495,
+        "voiceWeight": 0.520386
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-56",
+      "name": null,
+      "hexagram_id": 56,
+      "unicode": null,
+      "instruct": "kingwen_hex=56 | temporal=past | chaos=0.239 | whimsy=0.242 | darkTone=0.230 | coherence=0.522 | voiceWeight=0.526",
+      "design_prompt": "Voice shaped by hexagram 56 None: primary pool journeying_stranger, secondary soft_persistence, porosity 0. The Wanderer: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.239, whimsy=0.242, darkTone=0.230, coherence=0.522, voiceWeight=0.526.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 56 None. Your tone is shaped by pools journeying_stranger and soft_persistence. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.239213,
+        "whimsy": 0.241633,
+        "darkTone": 0.229872,
+        "coherence": 0.522051,
+        "voiceWeight": 0.526374
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-57",
+      "name": null,
+      "hexagram_id": 57,
+      "unicode": null,
+      "instruct": "kingwen_hex=57 | temporal=past | chaos=0.258 | whimsy=0.285 | darkTone=0.236 | coherence=0.508 | voiceWeight=0.530",
+      "design_prompt": "Voice shaped by hexagram 57 None: primary pool soft_persistence, secondary enduring_rhythm, porosity 0. The Gentle: boundary YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.258, whimsy=0.285, darkTone=0.236, coherence=0.508, voiceWeight=0.530.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 57 None. Your tone is shaped by pools soft_persistence and enduring_rhythm. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.25809,
+        "whimsy": 0.284634,
+        "darkTone": 0.236145,
+        "coherence": 0.50797,
+        "voiceWeight": 0.530372
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-58",
+      "name": null,
+      "hexagram_id": 58,
+      "unicode": null,
+      "instruct": "kingwen_hex=58 | temporal=past | chaos=0.268 | whimsy=0.305 | darkTone=0.226 | coherence=0.518 | voiceWeight=0.538",
+      "design_prompt": "Voice shaped by hexagram 58 None: primary pool open_pleasure, secondary harmonic_flow, porosity 0. The Joyous: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.268, whimsy=0.305, darkTone=0.226, coherence=0.518, voiceWeight=0.538.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 58 None. Your tone is shaped by pools open_pleasure and harmonic_flow. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.268185,
+        "whimsy": 0.304823,
+        "darkTone": 0.226051,
+        "coherence": 0.518065,
+        "voiceWeight": 0.538448
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-59",
+      "name": null,
+      "hexagram_id": 59,
+      "unicode": null,
+      "instruct": "kingwen_hex=59 | temporal=past | chaos=0.280 | whimsy=0.267 | darkTone=0.265 | coherence=0.470 | voiceWeight=0.501",
+      "design_prompt": "Voice shaped by hexagram 59 None: primary pool scattering_wind, secondary measured_restraint, porosity 0. Dispersion: dissipator ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.280, whimsy=0.267, darkTone=0.265, coherence=0.470, voiceWeight=0.501.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 59 None. Your tone is shaped by pools scattering_wind and measured_restraint. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.279591,
+        "whimsy": 0.266869,
+        "darkTone": 0.265203,
+        "coherence": 0.46956,
+        "voiceWeight": 0.501138
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-60",
+      "name": null,
+      "hexagram_id": 60,
+      "unicode": null,
+      "instruct": "kingwen_hex=60 | temporal=past | chaos=0.285 | whimsy=0.277 | darkTone=0.260 | coherence=0.475 | voiceWeight=0.505",
+      "design_prompt": "Voice shaped by hexagram 60 None: primary pool measured_restraint, secondary community_source, porosity 0. Limitation: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.285, whimsy=0.277, darkTone=0.260, coherence=0.475, voiceWeight=0.505.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 60 None. Your tone is shaped by pools measured_restraint and community_source. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.284638,
+        "whimsy": 0.276963,
+        "darkTone": 0.260155,
+        "coherence": 0.474607,
+        "voiceWeight": 0.505176
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-61",
+      "name": null,
+      "hexagram_id": 61,
+      "unicode": null,
+      "instruct": "kingwen_hex=61 | temporal=past | chaos=0.265 | whimsy=0.339 | darkTone=0.211 | coherence=0.502 | voiceWeight=0.519",
+      "design_prompt": "Voice shaped by hexagram 61 None: primary pool sincere_resonance, secondary soft_persistence, porosity 0. Inner Truth: transformer YIELD | yin=0.33 yang=0.67 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.265, whimsy=0.339, darkTone=0.211, coherence=0.502, voiceWeight=0.519.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 61 None. Your tone is shaped by pools sincere_resonance and soft_persistence. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.264601,
+        "whimsy": 0.339042,
+        "darkTone": 0.210738,
+        "coherence": 0.502239,
+        "voiceWeight": 0.518841
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-62",
+      "name": null,
+      "hexagram_id": 62,
+      "unicode": null,
+      "instruct": "kingwen_hex=62 | temporal=past | chaos=0.261 | whimsy=0.264 | darkTone=0.214 | coherence=0.499 | voiceWeight=0.502",
+      "design_prompt": "Voice shaped by hexagram 62 None: primary pool cautious_flight, secondary restrained_storage, porosity 0. Preponderance of the Small: dissipator WAIT | yin=0.67 yang=0.33 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.261, whimsy=0.264, darkTone=0.214, coherence=0.499, voiceWeight=0.502.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 62 None. Your tone is shaped by pools cautious_flight and restrained_storage. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.261265,
+        "whimsy": 0.264245,
+        "darkTone": 0.213504,
+        "coherence": 0.498782,
+        "voiceWeight": 0.502188
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-63",
+      "name": null,
+      "hexagram_id": 63,
+      "unicode": null,
+      "instruct": "kingwen_hex=63 | temporal=past | chaos=0.272 | whimsy=0.291 | darkTone=0.245 | coherence=0.469 | voiceWeight=0.496",
+      "design_prompt": "Voice shaped by hexagram 63 None: primary pool achieved_state, secondary deep_test, porosity 0. After Completion: boundary WAIT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.272, whimsy=0.291, darkTone=0.245, coherence=0.469, voiceWeight=0.496.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 63 None. Your tone is shaped by pools achieved_state and deep_test. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.272272,
+        "whimsy": 0.290993,
+        "darkTone": 0.244843,
+        "coherence": 0.468875,
+        "voiceWeight": 0.495663
+      }
+    },
+    {
+      "profile_id": "kingwen-hex-64",
+      "name": null,
+      "hexagram_id": 64,
+      "unicode": null,
+      "instruct": "kingwen_hex=64 | temporal=past | chaos=0.264 | whimsy=0.247 | darkTone=0.265 | coherence=0.480 | voiceWeight=0.511",
+      "design_prompt": "Voice shaped by hexagram 64 None: primary pool becoming_chaos, secondary renewal_light, porosity 0. Before Completion: transformer ADAPT | yin=0.50 yang=0.50 yao=0.00 | changing=0.00 intent_match=0.50. Express chaos=0.264, whimsy=0.247, darkTone=0.265, coherence=0.480, voiceWeight=0.511.",
+      "voice_type": "designed",
+      "preset_engine": "qwen",
+      "preset_voice_id": null,
+      "personality": "You are the voice of hexagram 64 None. Your tone is shaped by pools becoming_chaos and renewal_light. Porosity 0 governs how much outside emotion passes through you.",
+      "source": "kingwen-collapse-full-128",
+      "consensus_vector": {
+        "chaos": 0.263888,
+        "whimsy": 0.24668,
+        "darkTone": 0.265203,
+        "coherence": 0.479654,
+        "voiceWeight": 0.511233
+      }
+    }
+  ]
+}

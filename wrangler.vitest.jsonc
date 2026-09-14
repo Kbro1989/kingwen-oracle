@@ -1,0 +1,28 @@
+{
+  "name": "kingwen-oracle",
+  "main": "src/index.ts",
+  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_date": "2026-07-05",
+  "ai": {
+    "binding": "AI"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "KINGWEN_AVATAR_CACHE",
+      "id": "c39fc2ed3ced4b988224861476ca8def"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "kingwen_oracle_db",
+      "database_name": "kingwen-oracle-db",
+      "database_id": "b72b2dfe-eee4-4997-8a46-456d1bb56559"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "kingwen_oracle_assets",
+      "bucket_name": "kingwen-oracle-assets"
+    }
+  ]
+}

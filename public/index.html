@@ -1,32 +1,278 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Hello, World!</title>
-	</head>
-	<body>
-		<h1 id="heading"></h1>
-		<p>This page comes from a static asset stored at `public/index.html` as configured in `wrangler.jsonc`.</p>
-		<button id="button" type="button">Fetch a random UUID</button>
-		<output id="random" for="button"></output>
-		<script>
-			fetch('/message')
-				.then((resp) => resp.text())
-				.then((text) => {
-					const h1 = document.getElementById('heading');
-					h1.textContent = text;
-				});
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>King Wen Oracle — Sovereign Runtime</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f1a;
+      --panel: #111827;
+      --border: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo { font-weight: 700; letter-spacing: 0.2em; }
+    .badge {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    main {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 960px) {
+      main { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .panel h3 {
+      margin: 0 0 10px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+    }
+    textarea, input, select {
+      width: 100%;
+      background: #0b0f1a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font: inherit;
+    }
+    textarea { min-height: 140px; resize: vertical; }
+    .row { display: flex; gap: 8px; align-items: center; }
+    .row > * { flex: 1; }
+    button {
+      background: #0b0f1a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+    .primary { background: var(--accent); color: #0b0f1a; border-color: var(--accent); font-weight: 600; }
+    .primary:hover { filter: brightness(1.1); }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+    .dot.off { background: var(--danger); box-shadow: 0 0 8px var(--danger); }
+    #output {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #d1d5db;
+    }
+    .muted { color: var(--muted); }
+    .accent { color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+    .card {
+      background: #0b0f1a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.15em; }
+    .card .value { font-size: 18px; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">KING WEN ORACLE</div>
+    <div class="badge" id="worker-version">worker loading</div>
+    <div class="badge" id="backend-badge">backend resolving</div>
+    <span class="status"><span class="dot" id="status-dot"></span><span id="status-text">ready</span></span>
+  </header>
 
-			const button = document.getElementById("button");
-			button.addEventListener("click", () => {
-				fetch('/random')
-					.then((resp) => resp.text())
-					.then((text) => {
-						const random = document.getElementById('random');
-						random.textContent = text;
-					});
-			});
-		</script>
-	</body>
+  <main>
+    <section class="panel">
+      <h3>Consult</h3>
+      <textarea id="consult-text" placeholder="Ask the oracle...">Desktop advisor heartbeat</textarea>
+      <div class="row" style="margin-top:10px">
+        <input id="emotional-input" type="number" value="50" min="0" max="100" />
+        <button class="primary" id="consult-btn">Consult</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button id="random-btn">Random</button>
+        <button id="blueprint-btn">Blueprint</button>
+      </div>
+
+      <h3 style="margin-top:18px">Voice</h3>
+      <textarea id="tts-text" placeholder="Text to speak...">Hello from the oracle.</textarea>
+      <div class="row" style="margin-top:10px">
+        <select id="speaker">
+          <option value="luna">luna</option>
+          <option value="echo">echo</option>
+          <option value="nova">nova</option>
+        </select>
+        <button class="primary" id="tts-btn">Speak</button>
+      </div>
+
+      <h3 style="margin-top:18px">Multiplayer</h3>
+      <div class="row">
+        <input id="session-id" value="dashboard-session" />
+        <button id="join-btn">Join</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <input id="ws-event-type" value="chat" />
+        <button id="ws-send-btn">Send</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Runtime</h3>
+      <div class="grid" style="margin-bottom:12px">
+        <div class="card"><div class="label">Route</div><div class="value muted" id="last-route">—</div></div>
+        <div class="card"><div class="label">Status</div><div class="value" id="last-status">—</div></div>
+        <div class="card"><div class="label">Latency</div><div class="value" id="last-ms">—</div></div>
+        <div class="card"><div class="label">Session</div><div class="value muted" id="last-session">—</div></div>
+      </div>
+      <h3>Output</h3>
+      <div id="output" class="panel">Open a route or send a message.</div>
+    </section>
+  </main>
+
+  <script>
+    const API = 'https://kingwen-oracle.kristain33rs.workers.dev';
+    const output = document.getElementById('output');
+    const lastRoute = document.getElementById('last-route');
+    const lastStatus = document.getElementById('last-status');
+    const lastMs = document.getElementById('last-ms');
+    const lastSession = document.getElementById('last-session');
+
+    function setStatus(kind, text) {
+      const dot = document.getElementById('status-dot');
+      const label = document.getElementById('status-text');
+      label.textContent = text;
+      dot.classList.toggle('off', kind !== 'ok');
+    }
+
+    function appendOutput(text) {
+      output.textContent = text + '\n\n' + output.textContent;
+    }
+
+    async function loadVersion() {
+      const res = await fetch(`${API}/health`);
+      const data = await res.json();
+      document.getElementById('worker-version').textContent = `worker ${data.service || 'kingwen-oracle'}`;
+      document.getElementById('backend-badge').textContent = `backend ${data.status || 'ok'}`;
+      setStatus('ok', 'connected');
+    }
+
+    async function post(path, body) {
+      const start = performance.now();
+      const res = await fetch(`${API}${path}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body || {}),
+      });
+      const ms = Math.round(performance.now() - start);
+      lastRoute.textContent = path;
+      lastStatus.textContent = String(res.status);
+      lastStatus.style.color = res.ok ? '#22c55e' : '#f87171';
+      lastMs.textContent = `${ms}ms`;
+      return { res, ms, data: await res.json().catch(() => ({})) };
+    }
+
+    async function get(path) {
+      const start = performance.now();
+      const res = await fetch(`${API}${path}`);
+      const ms = Math.round(performance.now() - start);
+      lastRoute.textContent = path;
+      lastStatus.textContent = String(res.status);
+      lastStatus.style.color = res.ok ? '#22c55e' : '#f87171';
+      lastMs.textContent = `${ms}ms`;
+      return { res, ms, data: await res.json().catch(() => ({})) };
+    }
+
+    document.getElementById('consult-btn').addEventListener('click', async () => {
+      const text = document.getElementById('consult-text').value || '';
+      const emotional_input = Number(document.getElementById('emotional-input').value || 50);
+      const { res, ms, data } = await post('/consult', { text, session_id: 'web-ui', emotional_input });
+      lastSession.textContent = data.session_id || data.emotional_tongue?.hexagram_id ? `hex ${data.emotional_tongue?.hexagram_id}` : '—';
+      appendOutput(`CONSULT ${res.status} ${ms}ms\n${JSON.stringify(data, null, 2)}`);
+    });
+
+    document.getElementById('random-btn').addEventListener('click', async () => {
+      const { res, ms, data } = await get('/random');
+      appendOutput(`RANDOM ${res.status} ${ms}ms\n${JSON.stringify(data, null, 2)}`);
+    });
+
+    document.getElementById('blueprint-btn').addEventListener('click', async () => {
+      const text = document.getElementById('consult-text').value || '';
+      const { res, ms, data } = await post('/blueprint', { text, session_id: 'web-ui' });
+      appendOutput(`BLUEPRINT ${res.status} ${ms}ms\n${JSON.stringify(data, null, 2)}`);
+    });
+
+    document.getElementById('tts-btn').addEventListener('click', async () => {
+      const text = document.getElementById('tts-text').value || '';
+      const speaker = document.getElementById('speaker').value;
+      const { res, ms, data } = await post('/tts', { text, session_id: 'web-ui', speaker });
+      appendOutput(`TTS ${res.status} ${ms}ms\n${JSON.stringify({ ...data, audio: res.headers.get('content-type') }, null, 2)}`);
+    });
+
+    document.getElementById('join-btn').addEventListener('click', async () => {
+      const sessionId = document.getElementById('session-id').value || 'dashboard-session';
+      const { res, data } = await get(`/v1/kingwen/avatar/${encodeURIComponent(sessionId)}?phase=present`);
+      lastSession.textContent = sessionId;
+      appendOutput(`AVATAR ${res.status}\n${JSON.stringify({ session_id: data.session_id, totalNodes: data.meta?.totalNodes, dominant: data.dominant?.id, voidCount: data.meta?.voidNodes }, null, 2)}`);
+    });
+
+    document.getElementById('ws-send-btn').addEventListener('click', async () => {
+      const sessionId = document.getElementById('session-id').value || 'dashboard-session';
+      const type = document.getElementById('ws-event-type').value || 'chat';
+      const ws = new WebSocket(`${API}/ws?session_id=${encodeURIComponent(sessionId)}`);
+      ws.onopen = () => {
+        appendOutput(`WS OPEN ${sessionId}`);
+        ws.send(JSON.stringify({ type, session_id: sessionId, text: 'hello from browser' }));
+      };
+      ws.onmessage = (ev) => appendOutput(`WS MSG\n${ev.data}`);
+      ws.onerror = (ev) => appendOutput(`WS ERROR\n${String(ev)}`);
+      ws.onclose = (ev) => appendOutput(`WS CLOSE ${ev.code} ${ev.reason}`);
+    });
+
+    loadVersion();
+  </script>
+</body>
 </html>
